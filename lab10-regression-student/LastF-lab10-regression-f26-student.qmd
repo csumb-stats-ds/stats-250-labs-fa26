@@ -148,9 +148,9 @@ black_lm <- ___(_____ ~ _____, data = black)
 
 (LT 26) Write the null and alternative hypotheses for a regression hypothesis of relative fecundity and fork length for *yellowtail* female rockfish, both symbolically and verbally. The researcher's hypothesized expectations of the relationship have not changed.
 
-> $H_{0,~male}$:  
+> $H_{0,~yt}$:  
 > 
-> $H_{1,~male}$:  
+> $H_{1,~yt}$:  
 > 
 
 
