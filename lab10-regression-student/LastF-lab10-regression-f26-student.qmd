@@ -131,7 +131,7 @@ gf_point(rfecun ~ fkl, data=fishdat,
 
 ### 1.5. 
 
-(LT R8) To analyze the linear relationships separately for each sex, we need to separate out the cases of each sex from our dataset. Fill in the blanks in the code below to extract out first the male and then the female cases from the original dataset (Hint: you learned this code earlier in the semester -- refer to your appendix/primer if you need a refresher). After you have done so, create the linear model for each. 
+(LT R8) To analyze the linear relationships separately for each species, we need to separate out the cases of each species from our dataset. Fill in the blanks in the code below to extract out first the Yellowtail and then the Blackgill cases from the original dataset (Hint: you learned this code earlier in the semester -- refer to your appendix/primers if you need a refresher). After you have done so, create the linear model for each. 
 
 ```{r}
 #| label: build-models-separate
