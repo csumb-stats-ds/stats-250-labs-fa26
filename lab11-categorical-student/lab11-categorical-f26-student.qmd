@@ -1,0 +1,43 @@
+---
+title: "Lab 11: Categorical Inference"
+author: "NAME"
+format: html
+embed-resources: true
+html-math-method: mathml
+execute: 
+  warning: false
+  echo: true
+  error: false
+---
+
+
+## Before you start:
+
+1. Complete the Lab Primer linked in Canvas.  
+2. Be sure you have opened the `lab10-regression-student.Rproj` file.  
+
+
+
+
+**Reminder:** Before you start the lab, add the code that will load any other packages you might need into this code chunk. 
+
+```{r}
+#| label: setup
+#| include: false
+library(tidyverse)
+
+```
+
+
+You can add code chunks and information as needed to complete your lab below. You are not submitting this file; it is only a location for you to complete your work before recording your answers in the Canvas assignment. 
+
+
+
+
+
+
+
+
+
+
+
